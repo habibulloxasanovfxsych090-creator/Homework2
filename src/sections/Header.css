@@ -1,0 +1,31 @@
+.site-header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 30px 10%;
+  z-index: 100;
+}
+.logom{
+  width: 40px;
+  height: 57px;
+}
+.logo-fallback {
+  font-size: 28px;
+  color: white;
+}
+
+.navigation a {
+  color: rgba(255, 255, 255, 0.7);
+  text-decoration: none;
+  margin-left: 30px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.navigation a.active, .navigation a:hover {
+  color: #fcff42;
+}

@@ -1,0 +1,37 @@
+.excursion-item {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+  padding: 20px;
+  background: #f8f9fa;
+  border-radius: 12px;
+  transition: transform 0.2s ease;
+}
+
+.excursion-item:hover {
+  transform: translateY(-5px);
+}
+
+.excursion-icon {
+  font-size: 32px;
+  background: #e0f7fa;
+  padding: 12px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 60px;
+  height: 60px;
+}
+
+.excursion-text h4 {
+  font-size: 18px;
+  color: #222;
+  margin-bottom: 8px;
+}
+
+.excursion-text p {
+  font-size: 14px;
+  color: #666;
+  line-height: 1.5;
+}

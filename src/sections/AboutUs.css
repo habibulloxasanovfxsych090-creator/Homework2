@@ -1,0 +1,38 @@
+.about-section {
+  background-image: url('https://i.ibb.co/0Rh8HDcC/image.png');
+  background-size: cover;
+  background-position: center;
+  height: 500px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0 20px;
+}
+.h3{
+    text-align: start;
+}
+.about-white-box {
+  background: white;
+  padding: 40px;
+  max-width: 600px;
+  border-radius: 4px;
+  text-align: center;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
+
+.about-white-box h3 {
+  color: #00bcd4;
+  margin-bottom: 20px;
+  font-size: 22px;
+}
+
+.about-white-box p {
+  font-size: 14px;
+  color: #444;
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+p{
+    text-align: start;
+    font-size: 14px;
+}
